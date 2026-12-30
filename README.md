@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D1A,50:1E1B4B,100:6366F1&height=210&section=header&text=Yahya%20ElBaw&fontSize=56&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Software%20Developer%20%E2%80%A2%20Web%2C%20Desktop%20%26%20Mobile&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Yahya ElBaw Banner" />
+  <img src="./banner.jpg" width="100%" alt="Yahya ElBaw Banner" />
 </div>
 
 <div align="center">
