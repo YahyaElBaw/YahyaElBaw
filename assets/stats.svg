@@ -1,0 +1,29 @@
+<svg width="460" height="175" viewBox="0 0 460 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Stats">
+  <rect x="0.5" y="0.5" width="459" height="174" rx="12" fill="#0B0D1A" stroke="#312E81"/>
+  <text x="24" y="34" fill="#818CF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="700">YahyaElBaw's GitHub Stats</text>
+
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5">
+    <circle cx="32" cy="66" r="4" fill="#10B981"/>
+    <text x="46" y="70" fill="#CBD5E1">Public Repositories</text>
+    <text x="260" y="70" fill="#F8FAFC" font-weight="700">28</text>
+
+    <circle cx="32" cy="94" r="4" fill="#6366F1"/>
+    <text x="46" y="98" fill="#CBD5E1">Total Stars Earned</text>
+    <text x="260" y="98" fill="#F8FAFC" font-weight="700">0</text>
+
+    <circle cx="32" cy="122" r="4" fill="#10B981"/>
+    <text x="46" y="126" fill="#CBD5E1">Total Forks</text>
+    <text x="260" y="126" fill="#F8FAFC" font-weight="700">0</text>
+
+    <circle cx="32" cy="150" r="4" fill="#6366F1"/>
+    <text x="46" y="154" fill="#CBD5E1">Followers</text>
+    <text x="260" y="154" fill="#F8FAFC" font-weight="700">1</text>
+  </g>
+
+  <g transform="translate(345, 52)">
+    <circle cx="42" cy="46" r="38" stroke="#1E1B4B" stroke-width="7"/>
+    <circle cx="42" cy="46" r="38" stroke="#6366F1" stroke-width="7" stroke-dasharray="190 240" stroke-linecap="round" transform="rotate(-90 42 46)"/>
+    <text x="42" y="51" text-anchor="middle" fill="#10B981" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="800">28</text>
+    <text x="42" y="102" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">REPOS</text>
+  </g>
+</svg>

@@ -50,8 +50,8 @@
 ### 📊 GitHub Overview
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YahyaElBaw&show_icons=true&theme=tokyonight&bg_color=0B0D1A&border_color=312E81&title_color=818CF8&icon_color=10B981&text_color=E2E8F0&hide_border=false" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahyaElBaw&layout=compact&theme=tokyonight&bg_color=0B0D1A&border_color=312E81&title_color=818CF8&text_color=E2E8F0&hide_border=false" alt="Top Languages" />
+  <img width="48%" src="./assets/stats.svg" alt="GitHub Stats" />
+  <img width="48%" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
 <br />
